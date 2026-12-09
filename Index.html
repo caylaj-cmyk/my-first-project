@@ -4,173 +4,134 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Cayla Jore | My Portfolio</title>
-<script src="https://cdn.tailwindcss.com"></script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <style>
-    body { font-family: 'DM Sans', sans-serif; }
-    h1, h2, h3 { font-family: 'Playfair Display', serif; }
-    html { scroll-behavior: smooth; }
-    .pink-bg { background: #fff5f7; }
-    .pink-card { background: #ffffff; border: 1px solid #f7dce5; }
-    .pink-text { color: #c45c82; }
-    .section-title { color: #9f4569; }
-    .photo-frame { border: 8px solid white; box-shadow: 0 8px 25px #dca5b955; }
-  </style>
+<link rel="stylesheet" href="style.css">
 </head>
 
-<body class="pink-bg text-gray-700">
+<body>
 
   <!-- NAVIGATION -->
-  <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-pink-100">
-    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-      <a href="#home" class="text-2xl font-bold pink-text">Cayla.</a>
-      <div class="hidden md:flex gap-6 text-sm font-semibold">
-        <a href="#about" class="hover:text-pink-500">About</a>
-        <a href="#skills" class="hover:text-pink-500">My Skills</a>
-        <a href="#talents" class="hover:text-pink-500">Talents</a>
-        <a href="#journey" class="hover:text-pink-500">IT Journey</a>
-        <a href="#projects" class="hover:text-pink-500">Projects</a>
-        <a href="#video" class="hover:text-pink-500">Video</a>
-        <a href="#contact" class="hover:text-pink-500">Contact</a>
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="#home" class="nav__logo">Cayla.</a>
+      <div class="nav__links">
+        <a href="#about">About</a>
+        <a href="#skills">My Skills</a>
+        <a href="#talents">Talents</a>
+        <a href="#journey">IT Journey</a>
+        <a href="#projects">Projects</a>
+        <a href="#video">Video</a>
+        <a href="#contact">Contact</a>
       </div>
     </div>
   </nav>
 
-  <!-- HERO -->
-  <section id="home" class="max-w-6xl mx-auto px-6 py-20 md:py-28">
-    <div class="grid md:grid-cols-2 gap-12 items-center">
+  <section id="home" class="hero">
+    <div class="hero__grid">
       <div>
-        <p class="pink-text font-bold tracking-widest uppercase text-sm mb-4">
-          Welcome to my little world
-        </p>
-        <h1 class="text-5xl md:text-7xl font-bold leading-tight text-gray-800">
+        <p class="eyebrow">Welcome to my little world</p>
+        <h1 class="hero__title">
           Hello, I'm <span class="pink-text">Cayla Jore.</span>
         </h1>
-        <p class="mt-6 text-gray-600 leading-8 max-w-lg">
+        <p class="text hero__intro">
           An aspiring IT professional, a movie lover, and someone who enjoys
           learning new things. This website is a little collection of my
           story, interests, and journey as a student.
         </p>
-        <div class="flex flex-wrap gap-3 mt-8">
-          <a href="#about" class="bg-pink-400 text-white px-7 py-3 rounded-full hover:bg-pink-500 transition">
-            Get to know me
-          </a>
-          <a href="#projects" class="border border-pink-300 pink-text px-7 py-3 rounded-full hover:bg-pink-100 transition">
-            View my work
-          </a>
+        <div class="hero__buttons">
+          <a href="#about" class="btn btn--solid">Get to know me</a>
+          <a href="#projects" class="btn btn--outline">View my work</a>
         </div>
-        <p class="mt-8 text-sm text-gray-400">Based in Roxas City, Capiz · BSIT Student</p>
+        <p class="hero__location">Based in Roxas City, Capiz · BSIT Student</p>
       </div>
 
-      <div class="flex justify-center">
-        <div class="relative">
-          <div class="absolute -inset-5 bg-pink-200 rounded-full blur-2xl opacity-50"></div>
-          <img src="images/profile.jpg" alt="Portrait of Cayla Jore"
-            class="relative photo-frame w-72 h-80 md:w-80 md:h-96 object-cover rounded-2xl">
-          <div class="absolute -bottom-5 -right-5 bg-white px-5 py-3 rounded-xl shadow-lg pink-text font-semibold">
-            ✿ Just being me
-          </div>
+      <div class="hero__photo-wrap">
+        <div class="hero__photo">
+          <div class="hero__glow"></div>
+          <img src="images/profile.jpg" alt="Portrait of Cayla Jore" class="hero__img">
+          <div class="hero__badge">✿ Just being me</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ABOUT ME -->
-  <section id="about" class="bg-white py-20">
-    <div class="max-w-5xl mx-auto px-6">
-      <p class="pink-text text-sm font-bold tracking-widest uppercase">A little introduction</p>
-      <h2 class="section-title text-4xl font-bold mt-2 mb-8">About Me</h2>
+  <section id="about" class="section section--white">
+    <div class="container container--medium">
+      <p class="eyebrow">A little introduction</p>
+      <h2 class="section-title">About Me</h2>
 
-      <div class="grid md:grid-cols-3 gap-8">
-        <div class="md:col-span-2">
-          <p class="leading-8 text-gray-600">
+      <div class="about__grid">
+        <div class="about__main">
+          <p class="text">
             Hi! I'm Cayla Jore from Roxas City, Capiz. I am a Bachelor of
             Science in Information Technology student at Filamer Christian
             University. I enjoy watching movies, eating my favorite foods,
             and discovering new things.
           </p>
-          <p class="leading-8 text-gray-600 mt-4">
+          <p class="text">
             My journey as a student has taught me to be patient, creative,
             and willing to learn. I created this portfolio to share a little
             about my background, interests, and the things I have worked on.
           </p>
         </div>
 
-        <div class="pink-bg p-6 rounded-2xl">
-          <h3 class="text-xl font-bold pink-text mb-4">My Background</h3>
-          <p class="text-sm leading-7"><b>Elementary:</b><br>Plaridel East Elementary School</p>
-          <p class="text-sm leading-7 mt-3"><b>Junior &amp; Senior High:</b><br>Capiz National High School</p>
-          <p class="text-sm leading-7 mt-3"><b>College:</b><br>Filamer Christian University</p>
-          <p class="text-sm leading-7 mt-3"><b>Course:</b><br>BS Information Technology</p>
+        <div class="about__background">
+          <h3>My Background</h3>
+          <p><b>Elementary:</b><br>Plaridel East Elementary School</p>
+          <p><b>Junior &amp; Senior High:</b><br>Capiz National High School</p>
+          <p><b>College:</b><br>Filamer Christian University</p>
+          <p><b>Course:</b><br>BS Information Technology</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- MY IT SKILLS -->
-  <section id="skills" class="py-20">
-    <div class="max-w-6xl mx-auto px-6">
+  <section id="skills" class="section skills">
+    <div class="container">
+      <p class="eyebrow">My learning journey</p>
+      <h2 class="section-title">My Skills &amp; Interests in IT</h2>
 
-      <p class="pink-text text-sm font-bold tracking-widest uppercase">
-        My learning journey
-      </p>
+      <div class="skills__grid">
 
-      <h2 class="section-title text-4xl font-bold mt-2 mb-10">
-        My Skills &amp; Interests in IT
-      </h2>
-
-      <div class="grid md:grid-cols-3 gap-7">
-
-        <!-- CARD 1 -->
-        <article class="pink-card rounded-2xl overflow-hidden shadow-sm">
-          <img src="images/web.png" alt="HTML and CSS coding on a laptop"
-            class="w-full h-64 object-cover">
-          <div class="p-6">
-            <h3 class="text-xl font-bold">Web Development</h3>
-            <p class="text-sm text-gray-500 mt-3 leading-7">
+        <article class="card card--shadow">
+          <img src="images/web.png" alt="HTML and CSS coding on a laptop" class="skills__img">
+          <div class="card__body">
+            <h3 class="card__title">Web Development</h3>
+            <p class="card__text">
               I am learning HTML and CSS to create and design websites.
               I enjoy making web pages with different layouts, colors,
               and styles.
             </p>
-            <p class="text-xs pink-text font-semibold mt-4">
-              Skills: HTML, CSS, Tailwind CSS
-            </p>
+            <p class="card__tag">Skills: HTML, CSS, Tailwind CSS</p>
           </div>
         </article>
 
-        <!-- CARD 2 -->
-        <article class="pink-card rounded-2xl overflow-hidden shadow-sm">
-          <img src="images/UX.webp" alt="Website interface design in Figma"
-            class="w-full h-64 object-cover">
-          <div class="p-6">
-            <h3 class="text-xl font-bold">UI/UX Design</h3>
-            <p class="text-sm text-gray-500 mt-3 leading-7">
+        <article class="card card--shadow">
+          <img src="images/UX.webp" alt="Website interface design in Figma" class="skills__img">
+          <div class="card__body">
+            <h3 class="card__title">UI/UX Design</h3>
+            <p class="card__text">
               I enjoy creating website layouts and designing user-friendly
               interfaces. I like choosing colors, arranging elements,
               and making designs look organized.
             </p>
-            <p class="text-xs pink-text font-semibold mt-4">
-              Skills: Figma, Creativity, Design
-            </p>
+            <p class="card__tag">Skills: Figma, Creativity, Design</p>
           </div>
         </article>
 
-        <!-- CARD 3 -->
-        <article class="pink-card rounded-2xl overflow-hidden shadow-sm">
-          <img src="images/SKS.PNG" alt="Student practicing programming"
-            class="w-full h-64 object-cover">
-          <div class="p-6">
-            <h3 class="text-xl font-bold">Programming &amp; Problem Solving</h3>
-            <p class="text-sm text-gray-500 mt-3 leading-7">
+        <article class="card card--shadow">
+          <img src="images/SKS.PNG" alt="Student practicing programming" class="skills__img">
+          <div class="card__body">
+            <h3 class="card__title">Programming &amp; Problem Solving</h3>
+            <p class="card__text">
               I am interested in learning programming languages,
               solving coding problems, fixing errors, and building
               useful projects.
             </p>
-            <p class="text-xs pink-text font-semibold mt-4">
-              Goals: Python, JavaScript, Coding
-            </p>
+            <p class="card__tag">Goals: Python, JavaScript, Coding</p>
           </div>
         </article>
 
@@ -178,52 +139,42 @@
     </div>
   </section>
 
-  <!-- MY SKILLS, TALENTS & WHY HIRE ME -->
-  <section id="talents" class="bg-white py-20">
-    <div class="max-w-6xl mx-auto px-6">
+  <section id="talents" class="section section--white talents">
+    <div class="container">
+      <p class="eyebrow">What I can offer</p>
+      <h2 class="section-title">My Skills &amp; Talents</h2>
 
-      <p class="pink-text text-sm font-bold tracking-widest uppercase">
-        What I can offer
-      </p>
-
-      <h2 class="section-title text-4xl font-bold mt-2 mb-4">
-        My Skills &amp; Talents
-      </h2>
-
-      <p class="text-gray-600 leading-8 max-w-3xl mb-10">
+      <p class="text talents__intro">
         As an aspiring IT professional, I am continuously developing my
         technical and creative abilities. I enjoy learning new things,
         exploring technology, and turning ideas into creative projects.
       </p>
 
-      <div class="grid md:grid-cols-3 gap-7">
+      <div class="talents__grid">
 
-        <!-- SKILL 1 -->
-        <article class="pink-card rounded-2xl p-7 shadow-sm">
-          <div class="text-4xl mb-5">💻</div>
-          <h3 class="text-xl font-bold pink-text">Technical Skills</h3>
-          <p class="text-sm text-gray-500 mt-3 leading-7">
+        <article class="card card--shadow talent-card">
+          <div class="talent-card__icon">💻</div>
+          <h3 class="card__title pink-text">Technical Skills</h3>
+          <p class="card__text">
             I have basic knowledge of HTML, CSS, Tailwind CSS, and Python.
             I am also learning how to create websites and understand
             programming concepts.
           </p>
         </article>
 
-        <!-- SKILL 2 -->
-        <article class="pink-card rounded-2xl p-7 shadow-sm">
-          <div class="text-4xl mb-5">🎨</div>
-          <h3 class="text-xl font-bold pink-text">Creative Talents</h3>
-          <p class="text-sm text-gray-500 mt-3 leading-7">
+        <article class="card card--shadow talent-card">
+          <div class="talent-card__icon">🎨</div>
+          <h3 class="card__title pink-text">Creative Talents</h3>
+          <p class="card__text">
             I enjoy designing website layouts, choosing colors, organizing
             content, and creating attractive user interfaces using Figma.
           </p>
         </article>
 
-        <!-- SKILL 3 -->
-        <article class="pink-card rounded-2xl p-7 shadow-sm">
-          <div class="text-4xl mb-5">🌟</div>
-          <h3 class="text-xl font-bold pink-text">Personal Strengths</h3>
-          <p class="text-sm text-gray-500 mt-3 leading-7">
+        <article class="card card--shadow talent-card">
+          <div class="talent-card__icon">🌟</div>
+          <h3 class="card__title pink-text">Personal Strengths</h3>
+          <p class="card__text">
             I am willing to learn, creative, responsible, patient, and
             open to challenges. I value teamwork and always try to
             improve my work.
@@ -232,17 +183,11 @@
 
       </div>
 
-      <!-- WHY HIRE ME -->
-      <div class="pink-bg rounded-2xl p-8 md:p-12 mt-10">
-        <p class="pink-text text-sm font-bold tracking-widest uppercase">
-          My value and potential
-        </p>
+      <div class="hire">
+        <p class="eyebrow">My value and potential</p>
+        <h2 class="section-title section-title--sm">Why Should You Hire Me?</h2>
 
-        <h2 class="section-title text-3xl font-bold mt-2 mb-5">
-          Why Should You Hire Me?
-        </h2>
-
-        <p class="text-gray-600 leading-8">
+        <p class="text">
           You should consider me because I am a motivated IT student
           who is eager to learn, develop new skills, and contribute
           fresh ideas. Although I am still gaining experience, I am
@@ -250,146 +195,134 @@
           hard to complete my responsibilities.
         </p>
 
-        <p class="text-gray-600 leading-8 mt-4">
+        <p class="text">
           I can bring creativity, dedication, problem-solving skills,
           and a positive attitude to a team. I believe that my willingness
           to learn and improve will help me grow and contribute to
           an organization.
         </p>
 
-        <div class="flex flex-wrap gap-3 mt-7">
-          <span class="bg-white pink-text px-4 py-2 rounded-full text-sm">Willing to Learn</span>
-          <span class="bg-white pink-text px-4 py-2 rounded-full text-sm">Teamwork</span>
-          <span class="bg-white pink-text px-4 py-2 rounded-full text-sm">Creativity</span>
-          <span class="bg-white pink-text px-4 py-2 rounded-full text-sm">Problem Solving</span>
-          <span class="bg-white pink-text px-4 py-2 rounded-full text-sm">Dedication</span>
+        <div class="chips">
+          <span class="chip">Willing to Learn</span>
+          <span class="chip">Teamwork</span>
+          <span class="chip">Creativity</span>
+          <span class="chip">Problem Solving</span>
+          <span class="chip">Dedication</span>
         </div>
       </div>
 
     </div>
   </section>
 
-  <!-- IT JOURNEY -->
-  <section id="journey" class="py-20">
-    <div class="max-w-5xl mx-auto px-6">
-      <p class="pink-text text-sm font-bold tracking-widest uppercase">Learning and growing</p>
-      <h2 class="section-title text-4xl font-bold mt-2 mb-8">My IT Journey</h2>
+  <section id="journey" class="section journey">
+    <div class="container container--medium">
+      <p class="eyebrow">Learning and growing</p>
+      <h2 class="section-title">My IT Journey</h2>
 
-      <div class="grid md:grid-cols-2 gap-10 items-center">
-        <img src="images/ss.png" alt="A study desk with a laptop and notebook"
-          class="rounded-2xl w-full h-72 object-cover shadow-lg">
+      <div class="journey__grid">
+        <img src="images/ss.png" alt="A study desk with a laptop and notebook" class="journey__img">
 
         <div>
-          <h3 class="text-2xl font-bold text-gray-800">Why I chose Information Technology</h3>
-          <p class="leading-8 text-gray-600 mt-4">
+          <h3 class="journey__title">Why I chose Information Technology</h3>
+          <p class="text journey__text">
             Being an IT student gives me opportunities to explore technology,
             learn programming, and understand how websites and applications
             are created.
           </p>
-          <p class="leading-8 text-gray-600 mt-3">
+          <p class="text journey__text">
             What I like most is turning ideas into something useful through
             design and coding. I know there are many things I still need to
             learn, but every activity and project helps me improve.
           </p>
-          <div class="flex flex-wrap gap-2 mt-5">
-            <span class="bg-pink-100 pink-text px-4 py-2 rounded-full text-sm">HTML</span>
-            <span class="bg-pink-100 pink-text px-4 py-2 rounded-full text-sm">CSS</span>
-            <span class="bg-pink-100 pink-text px-4 py-2 rounded-full text-sm">Tailwind CSS</span>
-            <span class="bg-pink-100 pink-text px-4 py-2 rounded-full text-sm">Figma</span>
+          <div class="chips">
+            <span class="chip chip--pink">HTML</span>
+            <span class="chip chip--pink">CSS</span>
+            <span class="chip chip--pink">Tailwind CSS</span>
+            <span class="chip chip--pink">Figma</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- PROJECTS -->
-  <section id="projects" class="bg-white py-20">
-    <div class="max-w-6xl mx-auto px-6">
-      <p class="pink-text text-sm font-bold tracking-widest uppercase">My school work</p>
-      <h2 class="section-title text-4xl font-bold mt-2 mb-10">Projects I've Worked On</h2>
+  <section id="projects" class="section section--white projects">
+    <div class="container">
+      <p class="eyebrow">My school work</p>
+      <h2 class="section-title">Projects I've Worked On</h2>
 
-      <div class="grid md:grid-cols-3 gap-7">
-        <article class="pink-card rounded-2xl overflow-hidden">
-          <img src="images/Separate 3 Images.png" alt="Cayla Glow Cart project screenshot"
-            class="w-full h-48 object-cover">
-          <div class="p-6">
-            <h3 class="text-xl font-bold">Cayla Glow Cart</h3>
-            <p class="text-sm leading-7 mt-2">
+      <div class="projects__grid">
+
+        <article class="card">
+          <img src="images/Separate 3 Images.png" alt="Cayla Glow Cart project screenshot" class="project__img">
+          <div class="card__body">
+            <h3 class="card__title">Cayla Glow Cart</h3>
+            <p class="project__text">
               An online shop interface designed to display products in a
               simple and attractive layout.
             </p>
-            <p class="text-xs pink-text font-semibold mt-4">Role: UI Designer</p>
-            <p class="text-xs text-gray-400 mt-1">Tools: Figma, HTML, CSS</p>
+            <p class="card__tag">Role: UI Designer</p>
+            <p class="project__tools">Tools: Figma, HTML, CSS</p>
           </div>
         </article>
 
-        <article class="pink-card rounded-2xl overflow-hidden">
-          <img src="images/Campussss.png" alt="ByteForce Smart Campus project screenshot"
-            class="w-full h-48 object-cover">
-          <div class="p-6">
-            <h3 class="text-xl font-bold">ByteForce</h3>
-            <p class="text-sm leading-7 mt-2">
+        <article class="card">
+          <img src="images/Campussss.png" alt="ByteForce Smart Campus project screenshot" class="project__img">
+          <div class="card__body">
+            <h3 class="card__title">ByteForce</h3>
+            <p class="project__text">
               A Smart Campus IT Support concept designed to help organize
               campus technology support services.
             </p>
-            <p class="text-xs pink-text font-semibold mt-4">Role: Compliance/Security Audit</p>
-            <p class="text-xs text-gray-400 mt-1">Tools: Figma, HTML</p>
+            <p class="card__tag">Role: Compliance/Security Audit</p>
+            <p class="project__tools">Tools: Figma, HTML</p>
           </div>
         </article>
 
-        <article class="pink-card rounded-2xl overflow-hidden">
-          <img src="images/snacks,png.jpg" alt="Flavors of Life food gallery screenshot"
-            class="w-full h-48 object-cover">
-          <div class="p-6">
-            <h3 class="text-xl font-bold">Flavors of Life</h3>
-            <p class="text-sm leading-7 mt-2">
+        <article class="card">
+          <img src="images/snacks,png.jpg" alt="Flavors of Life food gallery screenshot" class="project__img">
+          <div class="card__body">
+            <h3 class="card__title">Flavors of Life</h3>
+            <p class="project__text">
               A food photo gallery featuring different dishes using a
               responsive grid layout.
             </p>
-            <p class="text-xs pink-text font-semibold mt-4">Role: Web Designer/Developer</p>
-            <p class="text-xs text-gray-400 mt-1">Tools: HTML, CSS</p>
+            <p class="card__tag">Role: Web Designer/Developer</p>
+            <p class="project__tools">Tools: HTML, CSS</p>
           </div>
         </article>
+
       </div>
     </div>
   </section>
 
-  <!-- VIDEO -->
-  <section id="video" class="py-16 px-6 bg-pink-50">
-    <div class="max-w-4xl mx-auto text-center">
-      <h2 class="section-title text-3xl font-bold mb-4">
-        My Introduction Video
-      </h2>
+  <section id="video" class="video">
+    <div class="container container--video">
+      <h2 class="section-title section-title--sm">My Introduction Video</h2>
 
-      <p class="text-gray-600 mb-6">
+      <p class="text video__text">
         Get to know me through my short introduction.
       </p>
 
-      <video controls class="w-full max-w-2xl mx-auto rounded-2xl shadow-lg">
-        <source src="images/my-intro.mp4.mp4" type="video/mp4">
+      <video controls class="video__player">
+        <source src="images/my-intro.mp4" type="video/mp4">
         Your browser does not support the video.
       </video>
     </div>
   </section>
 
-  <!-- CONTACT -->
-  <section id="contact" class="bg-pink-100 py-20">
-    <div class="max-w-3xl mx-auto px-6 text-center">
-      <p class="pink-text text-sm font-bold tracking-widest uppercase">Let's connect</p>
-      <h2 class="text-4xl font-bold section-title mt-2">Thank You for Visiting!</h2>
-      <p class="text-gray-600 mt-5 leading-8">
+  <section id="contact" class="section contact">
+    <div class="container container--narrow">
+      <p class="eyebrow">Let's connect</p>
+      <h2 class="section-title">Thank You for Visiting!</h2>
+      <p class="text contact__text">
         Thank you for taking the time to explore my portfolio.
         I hope you enjoyed learning a little about me and my journey.
       </p>
-      <a href="mailto:your-email@caylajore"
-        class="inline-block mt-7 bg-pink-400 text-white px-8 py-3 rounded-full hover:bg-pink-500 transition">
-        Contact Me
-      </a>
+      <a href="mailto:your-email@caylajore" class="btn btn--solid">Contact Me</a>
     </div>
   </section>
 
-  <!-- FOOTER -->
-  <footer class="bg-white py-6 text-center text-sm text-gray-400">
+  <footer class="footer">
     <p>© 2026 Cayla Jore. Made with ♡ and a little pink.</p>
   </footer>
 
